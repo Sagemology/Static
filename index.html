@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#fff8df">
+  <meta name="description" content="A little sunflower surprise for Manisha Bisht.">
+  <title>A Little Bloom for Manisha</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <main>
+    <section class="welcome-scene" id="welcome-scene" aria-labelledby="welcome-title">
+      <div class="smiling-sun" aria-hidden="true">
+        <svg viewBox="0 0 120 120">
+          <g class="sun-rays" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="5">
+            <path d="M60 5v13M60 102v13M5 60h13M102 60h13M21 21l9 9M90 90l9 9M99 21l-9 9M30 90l-9 9" />
+          </g>
+          <circle cx="60" cy="60" r="34" fill="currentColor" />
+          <g fill="#755a37">
+            <ellipse cx="49" cy="57" rx="2.8" ry="4" />
+            <ellipse cx="71" cy="57" rx="2.8" ry="4" />
+          </g>
+          <path d="M49 68c6 9 16 9 22 0" fill="none" stroke="#755a37" stroke-linecap="round" stroke-width="3" />
+          <g fill="#efaa75" opacity=".72"><circle cx="41" cy="66" r="4"/><circle cx="79" cy="66" r="4"/></g>
+        </svg>
+      </div>
+
+      <div class="welcome-content" id="welcome-content">
+        <p class="welcome-kicker">A little sunshine for</p>
+        <h1 class="welcome-title" id="welcome-title">Manisha</h1>
+
+        <button class="sunflower-button" id="sunflower-button" type="button" aria-label="Tap the closed sunflower bud to make it bloom" aria-pressed="false">
+          <svg class="sunflower-art" viewBox="0 0 260 340" aria-hidden="true" focusable="false">
+            <path class="stem" d="M130 183c-3 46 8 91 0 146" />
+            <path class="leaf leaf-left" d="M128 254c-34-29-62-22-62-22 13 31 34 43 62 37" />
+            <path class="leaf leaf-right" d="M132 281c28-30 57-25 57-25-8 29-28 43-58 42" />
+            <path class="leaf-vein" d="M128 266 79 237M132 294l45-30" />
+            <g class="closed-bud">
+              <path class="bud-sepal" d="M130 167c-31-2-46-29-30-48l30 12 30-12c16 19 1 46-30 48Z" />
+              <path class="bud-petal" d="M130 143c-30-5-40-39-23-67 8-13 17-21 23-22 6 1 15 9 23 22 17 28 7 62-23 67Z" />
+              <path class="bud-fold" d="M130 57c-6 25-5 55 0 86" />
+              <path class="bud-sepal-tip" d="M130 166c-18-18-31-16-41-6 16 2 25 10 31 22M130 166c18-18 31-16 41-6-16 2-25 10-31 22" />
+            </g>
+            <g class="open-flower">
+              <g class="bloom-petals">
+                <ellipse cx="130" cy="68" rx="16" ry="38" transform="rotate(0 130 126)" />
+                <ellipse cx="130" cy="68" rx="16" ry="38" transform="rotate(30 130 126)" />
+                <ellipse cx="130" cy="68" rx="16" ry="38" transform="rotate(60 130 126)" />
+                <ellipse cx="130" cy="68" rx="16" ry="38" transform="rotate(90 130 126)" />
+                <ellipse cx="130" cy="68" rx="16" ry="38" transform="rotate(120 130 126)" />
+                <ellipse cx="130" cy="68" rx="16" ry="38" transform="rotate(150 130 126)" />
+                <ellipse cx="130" cy="68" rx="16" ry="38" transform="rotate(180 130 126)" />
+                <ellipse cx="130" cy="68" rx="16" ry="38" transform="rotate(210 130 126)" />
+                <ellipse cx="130" cy="68" rx="16" ry="38" transform="rotate(240 130 126)" />
+                <ellipse cx="130" cy="68" rx="16" ry="38" transform="rotate(270 130 126)" />
+                <ellipse cx="130" cy="68" rx="16" ry="38" transform="rotate(300 130 126)" />
+                <ellipse cx="130" cy="68" rx="16" ry="38" transform="rotate(330 130 126)" />
+              </g>
+              <circle class="flower-face" cx="130" cy="126" r="37" />
+              <g class="flower-eyes"><ellipse cx="118" cy="121" rx="2.8" ry="4.1"/><ellipse cx="142" cy="121" rx="2.8" ry="4.1"/></g>
+              <path class="flower-smile" d="M117 135c7 9 19 9 26 0" />
+              <g class="flower-cheeks"><circle cx="108" cy="133" r="4"/><circle cx="152" cy="133" r="4"/></g>
+            </g>
+          </svg>
+          <span class="sr-only">Bloom the sunflower</span>
+        </button>
+
+        <p class="bloom-hint" id="bloom-hint" aria-live="polite">Tap the bud to make it bloom</p>
+        <p class="affection-line" id="affection-line" aria-hidden="true">“Be like a sunflower, bloom wherever you are.<span class="quote-highlight">Some people don't even realise how beautifully they brighten someone else's world.</span>”<span class="quote-attribution">— A little thought for you 🌻</span></p>
+        <button class="continue-button" id="continue-button" type="button" hidden>Follow the petals <span aria-hidden="true">→</span></button>
+      </div>
+    </section>
+
+    <div class="petal-flight-layer" id="petal-flight-layer" aria-hidden="true"></div>
+
+    <section class="photo-page" id="photo-page" aria-labelledby="photo-title" hidden>
+      <div class="photo-doodles" aria-hidden="true">
+        <span class="photo-doodle photo-doodle--flower">✿</span>
+        <span class="photo-doodle photo-doodle--sparkle">✧</span>
+        <span class="photo-doodle photo-doodle--heart">♡</span>
+        <span class="photo-doodle photo-doodle--petal">✿</span>
+        <span class="photo-doodle photo-doodle--star">✦</span>
+      </div>
+      <button class="back-button" id="back-button" type="button"><span aria-hidden="true">←</span> Back to the bloom</button>
+      <div class="photo-card">
+        <div class="photo-copy">
+          <h2 class="sr-only" id="photo-title" tabindex="-1">A little thought for you</h2>
+          <div class="thought-list">
+            <div class="thought-card">
+              <button class="flower-trigger" type="button" aria-expanded="false" aria-controls="thought-quote" aria-label="Bloom the flower to reveal your note" title="Tap to reveal">
+                <svg class="quote-flower" viewBox="0 0 100 120" aria-hidden="true" focusable="false">
+                  <path class="quote-stem" d="M50 58c-3 19 4 38 0 57" />
+                  <path class="quote-leaf" d="M50 88C31 70 17 76 17 76c8 19 19 26 33 22" />
+                  <path class="quote-leaf-vein" d="m49 94-25-14" />
+                  <g class="flower-bud"><ellipse cx="50" cy="37" rx="12" ry="21"/><path d="M50 53c-10-12-21-10-26-4 10 1 16 6 20 14m6-10c10-12 21-10 26-4-10 1-16 6-20 14"/></g>
+                  <g class="flower-open">
+                    <g class="flower-petals">
+                      <ellipse cx="50" cy="17" rx="7" ry="16" transform="rotate(0 50 39)"/><ellipse cx="50" cy="17" rx="7" ry="16" transform="rotate(45 50 39)"/><ellipse cx="50" cy="17" rx="7" ry="16" transform="rotate(90 50 39)"/><ellipse cx="50" cy="17" rx="7" ry="16" transform="rotate(135 50 39)"/><ellipse cx="50" cy="17" rx="7" ry="16" transform="rotate(180 50 39)"/><ellipse cx="50" cy="17" rx="7" ry="16" transform="rotate(225 50 39)"/><ellipse cx="50" cy="17" rx="7" ry="16" transform="rotate(270 50 39)"/><ellipse cx="50" cy="17" rx="7" ry="16" transform="rotate(315 50 39)"/>
+                    </g>
+                    <circle class="flower-center" cx="50" cy="39" r="14"/><g class="flower-face"><circle cx="46" cy="37" r="1.6"/><circle cx="54" cy="37" r="1.6"/><path d="M46 43c2.5 3 5.5 3 8 0"/></g>
+                  </g>
+                </svg>
+              </button>
+              <blockquote class="thought-line" id="thought-quote" hidden>“A little mole over your nose that makes your smile even more special. And perhaps, the way you unknowingly make me smile just by being yourself.”</blockquote>
+            </div>
+          </div>
+          <button class="music-toggle" id="music-toggle-photo" type="button" aria-label="Play soft background music" aria-pressed="false">
+            <span aria-hidden="true">♫</span> <span class="music-label">Play soft music</span>
+          </button>
+          <button class="next-page-button" id="memory-next-button" type="button">
+            <span class="next-page-button__flower" aria-hidden="true">✿</span>
+            <span>Sweet Moments</span>
+            <span class="next-page-button__arrow" aria-hidden="true">→</span>
+          </button>
+        </div>
+        <figure class="portrait">
+          <div class="portrait-frame">
+            <picture>
+              <source srcset="./assets/manisha.webp" type="image/webp">
+              <img src="./assets/manisha.jpg" alt="Manisha Bisht in a light hoodie" width="1263" height="720" fetchpriority="high" decoding="async">
+            </picture>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="memories-page" id="memories-page" aria-labelledby="memories-title" hidden>
+      <div class="photo-doodles memory-doodles" aria-hidden="true">
+        <span class="photo-doodle photo-doodle--flower">✿</span>
+        <span class="photo-doodle photo-doodle--sparkle">✧</span>
+        <span class="photo-doodle photo-doodle--heart">♡</span>
+        <span class="photo-doodle photo-doodle--petal">✿</span>
+        <span class="photo-doodle photo-doodle--star">✦</span>
+      </div>
+      <button class="back-button" id="memory-back-button" type="button"><span aria-hidden="true">←</span> Back to the photo</button>
+      <div class="memories-content">
+        <section class="special-note-card" aria-labelledby="memories-title">
+          <span class="note-sparkle note-sparkle--left" aria-hidden="true">✧</span>
+          <p class="special-note-label"><span aria-hidden="true">♡</span> Special note <span aria-hidden="true">♡</span></p>
+          <h2 class="special-note" id="memories-title" tabindex="-1">Those little titora moments that somehow became some of my favourite memories.</h2>
+          <span class="note-sparkle note-sparkle--right" aria-hidden="true">✿</span>
+        </section>
+
+        <div class="video-grid" role="group" aria-label="Little memories">
+          <figure class="memory-video-card memory-video-card--one">
+            <video class="memory-video" controls muted loop playsinline preload="metadata" aria-label="Titora memory video one">
+              <source src="./assets/titora-moment-1.mp4" type="video/mp4">
+            </video>
+          </figure>
+          <figure class="memory-video-card memory-video-card--two">
+            <video class="memory-video" controls muted loop playsinline preload="metadata" aria-label="Titora memory video two">
+              <source src="./assets/titora-moment-2.mp4" type="video/mp4">
+            </video>
+          </figure>
+        </div>
+
+        <div class="memories-actions">
+          <button class="music-toggle" id="music-toggle-memories" type="button" aria-label="Play soft background music" aria-pressed="false">
+            <span aria-hidden="true">♫</span> <span class="music-label">Play soft music</span>
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <audio id="background-music" src="./assets/soft-bgm.mp3" preload="none"></audio>
+</body>
+</html>
