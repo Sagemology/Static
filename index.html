@@ -160,7 +160,84 @@
           <button class="music-toggle" id="music-toggle-memories" type="button" aria-label="Play soft background music" aria-pressed="false">
             <span aria-hidden="true">♫</span> <span class="music-label">Play soft music</span>
           </button>
+          <button class="next-page-button" id="letter-next-button" type="button">
+            <span class="next-page-button__flower" aria-hidden="true">✿</span>
+            <span>What it actually means</span>
+            <span class="next-page-button__arrow" aria-hidden="true">→</span>
+          </button>
         </div>
+      </div>
+    </section>
+
+    <div class="lily-transition" id="lily-transition" aria-hidden="true" hidden>
+      <svg class="transition-lily" viewBox="0 0 200 200" focusable="false">
+        <g class="lily-petals" fill="#fffef8" stroke="#d7cbb2" stroke-width="1.7" stroke-linejoin="round">
+          <path d="M100 112C75 85 76 47 100 12c24 35 25 73 0 100Z"/>
+          <path d="M100 112C64 106 35 79 22 40c40 8 73 30 78 72Z"/>
+          <path d="M100 112c36-6 65-33 78-72-40 8-73 30-78 72Z"/>
+          <path d="M100 112c-37 8-69-2-92-27 38-10 72-4 92 27Z"/>
+          <path d="M100 112c37 8 69-2 92-27-38-10-72-4-92 27Z"/>
+          <path d="M100 112c-21 18-42 20-64 12 20-21 43-28 64-12Z"/>
+          <path d="M100 112c21 18 42 20 64 12-20-21-43-28-64-12Z"/>
+        </g>
+        <g fill="none" stroke="#b99a54" stroke-width="2.5" stroke-linecap="round">
+          <path d="M100 112 87 78m13 34 13-34m-13 34V71"/>
+        </g>
+        <g fill="#c59443"><ellipse cx="87" cy="77" rx="3" ry="6" transform="rotate(-22 87 77)"/><ellipse cx="113" cy="77" rx="3" ry="6" transform="rotate(22 113 77)"/><ellipse cx="100" cy="70" rx="3" ry="6"/></g>
+      </svg>
+    </div>
+
+    <section class="letter-page" id="letter-page" aria-labelledby="letter-title" hidden>
+      <button class="back-button" id="letter-back-button" type="button"><span aria-hidden="true">←</span> Back to Sweet Moments</button>
+      <div class="letter-garden" aria-hidden="true">
+        <svg class="garden-definitions" width="0" height="0" focusable="false">
+          <defs>
+            <symbol id="garden-daisy" viewBox="0 0 60 84">
+              <path d="M30 40c-2 15 3 27 0 41M30 65C18 53 11 57 9 57c5 11 12 15 21 14m0 2c8-10 16-13 22-12-4 10-11 15-22 17" fill="none" stroke="#91a67b" stroke-width="2.3" stroke-linecap="round"/>
+              <g fill="#fffdf3" stroke="#d4b77e" stroke-width="1.2">
+                <ellipse cx="30" cy="13" rx="6" ry="12"/><ellipse cx="30" cy="13" rx="6" ry="12" transform="rotate(60 30 27)"/><ellipse cx="30" cy="13" rx="6" ry="12" transform="rotate(120 30 27)"/><ellipse cx="30" cy="13" rx="6" ry="12" transform="rotate(180 30 27)"/><ellipse cx="30" cy="13" rx="6" ry="12" transform="rotate(240 30 27)"/><ellipse cx="30" cy="13" rx="6" ry="12" transform="rotate(300 30 27)"/>
+              </g>
+              <circle cx="30" cy="27" r="8" fill="#e4bb58" stroke="#c79b43" stroke-width="1.4"/>
+            </symbol>
+          </defs>
+        </svg>
+        <svg class="garden-flower garden-flower--one" viewBox="0 0 60 84"><use href="#garden-daisy"/></svg>
+        <svg class="garden-flower garden-flower--two" viewBox="0 0 60 84"><use href="#garden-daisy"/></svg>
+        <svg class="garden-flower garden-flower--three" viewBox="0 0 60 84"><use href="#garden-daisy"/></svg>
+        <span class="garden-flower garden-flower--four">✧</span>
+        <svg class="garden-flower garden-flower--five" viewBox="0 0 60 84"><use href="#garden-daisy"/></svg>
+        <span class="garden-flower garden-flower--six">✧</span>
+      </div>
+      <article class="letter-paper">
+        <div class="letter-heading">
+          <svg class="letter-lily" viewBox="0 0 200 200" aria-hidden="true" focusable="false">
+            <g fill="none" stroke="#83946b" stroke-width="4" stroke-linecap="round"><path d="M100 111c-3 22 4 43 0 70"/><path d="M100 155c-16-20-33-22-49-18 13 17 28 23 49 22m0 10c15-20 31-23 47-22-10 16-25 25-47 28" fill="#a5b88a" stroke-width="2.5"/></g>
+            <g fill="#fffef8" stroke="#d7cbb2" stroke-width="1.7" stroke-linejoin="round">
+              <path d="M100 112C75 85 76 47 100 12c24 35 25 73 0 100Z"/><path d="M100 112C64 106 35 79 22 40c40 8 73 30 78 72Z"/><path d="M100 112c36-6 65-33 78-72-40 8-73 30-78 72Z"/><path d="M100 112c-37 8-69-2-92-27 38-10 72-4 92 27Z"/><path d="M100 112c37 8 69-2 92-27-38-10-72-4-92 27Z"/>
+            </g>
+            <g fill="none" stroke="#b99a54" stroke-width="2.5" stroke-linecap="round"><path d="M100 112 87 78m13 34 13-34m-13 34V71"/></g>
+            <g fill="#c59443"><ellipse cx="87" cy="77" rx="3" ry="6" transform="rotate(-22 87 77)"/><ellipse cx="113" cy="77" rx="3" ry="6" transform="rotate(22 113 77)"/><ellipse cx="100" cy="70" rx="3" ry="6"/></g>
+          </svg>
+          <h2 id="letter-title" tabindex="-1">What it actually means</h2>
+          <div class="letter-divider" aria-hidden="true">✧ &nbsp; ❀ &nbsp; ✧</div>
+        </div>
+        <div class="letter-body">
+          <p>A little something for you, Prilili! 🌷</p>
+          <p>I wanted to leave you with a few little things that reminded me of you.</p>
+          <p>First, this little octopus. The happy face reminds me of your cheerful self, while the sad one is for those days when things don't go quite right. But there's one little condition: it should always stay pink, because somehow, pink just feels like you. And of course, it had to be named Prilili. Some inside jokes are simply too precious to leave behind.</p>
+          <p>Then there's a little hazelnut chocolate, because I know how much you love hazelnut. I genuinely wished I could have found the bigger pack, but unfortunately, it wasn't available that day. So, please accept this little one, with the thought that I'd have happily gotten you the bigger one if I could. :')</p>
+          <p>As I head back to college, I know there are certain memories of Dehradun that I'll carry with me for a long time. And when I think about the moments I'll miss the most, quite a few of them begin with you.</p>
+          <p>It's those little everyday things — you moving your chair closer to mine, our spontaneous gossip sessions, the random conversations, and those moments when we'd lose track of time without even realising it. Nothing extraordinary was happening, yet somehow, those became the moments I'd wish I could revisit.</p>
+          <p>I guess some places become special not just because of where you went or what you did, but because of the people who made those ordinary days worth remembering. And you'll always be a lovely part of my Dehradun memories.</p>
+          <p>I'll remember your laughter, that little mole above your nose, your reddish hair, those golden earrings you wear, and that olive-green pullover that I don't think I'll ever forget. It's funny how the smallest details find such a permanent place in someone's memory.</p>
+          <p>Thank you for all the conversations, the laughter, the little titora sessions, and for introducing me to bits of the real world through your own experiences. Thank you for making so many otherwise ordinary days feel a little more special.</p>
+          <p>I don't know when we'll get to have another one of those random gossip sessions, but I genuinely hope life keeps giving you countless reasons to laugh just as freely as you do.</p>
+          <p>Keep smiling, keep being your wonderfully silly self, and never lose that little spark that makes you, you.</p>
+          <p class="letter-signoff">Until our next gossip session, Prilili. 🌻<br>Take care of yourself!</p>
+        </div>
+      </article>
+      <div class="letter-actions">
+        <button class="music-toggle" type="button" aria-label="Play soft background music" aria-pressed="false"><span aria-hidden="true">♫</span> <span class="music-label">Play soft music</span></button>
       </div>
     </section>
   </main>

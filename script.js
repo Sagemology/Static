@@ -11,6 +11,11 @@ const memoryNextButton = document.querySelector("#memory-next-button");
 const memoriesPage = document.querySelector("#memories-page");
 const memoriesTitle = document.querySelector("#memories-title");
 const memoryBackButton = document.querySelector("#memory-back-button");
+const letterNextButton = document.querySelector("#letter-next-button");
+const letterPage = document.querySelector("#letter-page");
+const letterTitle = document.querySelector("#letter-title");
+const letterBackButton = document.querySelector("#letter-back-button");
+const lilyTransition = document.querySelector("#lily-transition");
 const petalFlightLayer = document.querySelector("#petal-flight-layer");
 const backgroundMusic = document.querySelector("#background-music");
 const musicToggleButtons = [...document.querySelectorAll(".music-toggle")];
@@ -180,6 +185,38 @@ memoryBackButton?.addEventListener("click", () => {
     memoryNextButton.focus({ preventScroll: true });
   }, transitionDuration);
 });
+
+let lilyTransitionActive = false;
+
+const changeLetterPage = (opening) => {
+  if (lilyTransitionActive) return;
+  lilyTransitionActive = true;
+  const outgoing = opening ? memoriesPage : letterPage;
+  const incoming = opening ? letterPage : memoriesPage;
+  const focusTarget = opening ? letterTitle : letterNextButton;
+  const curtainDuration = prefersReducedMotion ? 80 : 1150;
+
+  lilyTransition.hidden = false;
+  if (opening) pauseMemoryVideos();
+
+  window.setTimeout(() => {
+    outgoing.classList.remove("is-visible");
+    outgoing.hidden = true;
+    incoming.scrollTop = 0;
+    incoming.hidden = false;
+    if (!opening) playMemoryVideos();
+    requestAnimationFrame(() => incoming.classList.add("is-visible"));
+  }, curtainDuration * 0.45);
+
+  window.setTimeout(() => {
+    lilyTransition.hidden = true;
+    lilyTransitionActive = false;
+    focusTarget.focus({ preventScroll: true });
+  }, curtainDuration);
+};
+
+letterNextButton?.addEventListener("click", () => changeLetterPage(true));
+letterBackButton?.addEventListener("click", () => changeLetterPage(false));
 
 if (backgroundMusic) {
   backgroundMusic.volume = 0.14;
